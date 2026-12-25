@@ -54,7 +54,7 @@ export function buildPersonJsonLd() {
     sameAs: [
       SITE_URL,
       'https://github.com/ayuslharora',
-      'https://linkedin.com/in/ayuslharora',
+      'https://www.linkedin.com/in/ayuslh/',
     ],
   };
 }

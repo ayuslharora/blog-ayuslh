@@ -130,7 +130,7 @@ export default function AboutPage() {
             <div className="absolute inset-0 bg-gradient-to-r from-amber-400 to-amber-200 transform -translate-y-full group-hover/github:translate-y-0 transition-transform duration-500 ease-in-out z-0" />
           </a>
 
-          <a href="https://linkedin.com/in/ayuslharora" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="group/linkedin relative overflow-hidden shrink-0 p-4 rounded-full bg-white text-black transition-transform duration-300 hover:scale-110 hover:-translate-y-1 hover:shadow-lg hover:shadow-amber-500/20">
+          <a href="https://www.linkedin.com/in/ayuslh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="group/linkedin relative overflow-hidden shrink-0 p-4 rounded-full bg-white text-black transition-transform duration-300 hover:scale-110 hover:-translate-y-1 hover:shadow-lg hover:shadow-amber-500/20">
             <svg className="relative z-10" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
             <div className="absolute inset-0 bg-gradient-to-r from-amber-400 to-amber-200 transform -translate-y-full group-hover/linkedin:translate-y-0 transition-transform duration-500 ease-in-out z-0" />
           </a>

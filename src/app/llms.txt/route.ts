@@ -42,7 +42,7 @@ Built with Next.js (App Router), TailwindCSS, and MDX. Content favors long-form,
 ## Author
 - Portfolio: https://ayuslh.in
 - GitHub: https://github.com/ayuslharora
-- LinkedIn: https://linkedin.com/in/ayuslharora
+- LinkedIn: https://www.linkedin.com/in/ayuslh/
 
 ## Series
 ${seriesSection}
